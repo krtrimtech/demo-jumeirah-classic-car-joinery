@@ -7,7 +7,7 @@
 // ============================================
 // 1. THREE.JS - 3D INTERACTIVE BACKGROUND
 // ============================================
-(function initHeroScene() {"
+(function initHeroScene() {
   const canvas = document.getElementById('heroCanvas');
   if (!canvas) return;
 
@@ -73,9 +73,9 @@
 
     const woodGroup = new THREE.Group();
     const blocks = [];
-    const colors = [0x8b5a2b, 0xd4af37, 0x4a2e1b];
+    const customColors = [0x8b5a2b, 0xd4af37, 0x4a2e1b];
     for (let i = 0; i < 8; i++) {
-      const block = createWoodBlock(colors[i % colors.length]);
+      const block = createWoodBlock(customColors[i % customColors.length]);
       block.position.set((Math.random() - 0.5) * 20, (Math.random() - 0.5) * 12, (Math.random() - 0.5) * 12 - 4);
       block.scale.set(1.2, 0.6, 1.2); // flat grain blocks
       woodGroup.add(block);
